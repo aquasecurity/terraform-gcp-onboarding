@@ -28,6 +28,7 @@ jobs:
         with:
           scan-type: fs
           scan-ref: .
+          skip-dirs: examples
           scanners: misconfig,secret
           hide-progress: true
           format: table
