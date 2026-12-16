@@ -30,7 +30,7 @@ to enable seamless integration with Aqua’s platform.
 
 Before using this module, ensure that you have the following:
 
-- Terraform version `1.6.4` or later.
+- Terraform version `1.7.0` or later.
 - `gcloud` CLI installed and configured.
 - `Python` 3+ installed.
 - Aqua Security account API credentials.
@@ -255,7 +255,7 @@ Before setting custom names, please ensure they comply with each resource's spec
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.6.4 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.7.0 |
 | <a name="requirement_external"></a> [external](#requirement\_external) | ~> 2.3.3 |
 | <a name="requirement_google"></a> [google](#requirement\_google) | ~> 5.30.0 |
 | <a name="requirement_http"></a> [http](#requirement\_http) | ~> 3.4.2 |
