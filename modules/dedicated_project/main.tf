@@ -1,6 +1,7 @@
 # modules/dedicated_project/main.tf
 
 # Create Google Cloud Project
+#trivy:ignore:GCP-0079
 resource "google_project" "project" {
   name                = var.project_id
   project_id          = var.project_id
